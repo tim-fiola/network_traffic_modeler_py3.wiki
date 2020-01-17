@@ -10,4 +10,6 @@ Get to know pyNTM: what is it, how does it work, how can it help me?
 * pyNTM features
 * Who is pyNTM for?
 
-This training course will help you determine if pyNTM can help you now
+This training course will help you determine if pyNTM can help you now.
+
+[Access the course here](https://github.com/tim-fiola/TRAINING---network_traffic_modeler_py3-pyNTM-/blob/master/pyNTM_training_module_1.pdf)
