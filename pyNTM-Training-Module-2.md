@@ -1,7 +1,7 @@
 # [pyNTM Training Module 2](https://github.com/tim-fiola/TRAINING---network_traffic_modeler_py3-pyNTM-/blob/master/pyNTM_training_module_2.pdf)
 ## Getting started with pyNTM (python3 Network Traffic Modeler)
 
-This module will get you started with pyNTM
+This module will get you started with pyNTM, with step-by-step walk-throughs (including pictures)
 * Downloading pyNTM
 * Setting up a virtual environment to use pyNTM 
 * Using the example files from the github repository, walk through (using screenshots) of the following:
