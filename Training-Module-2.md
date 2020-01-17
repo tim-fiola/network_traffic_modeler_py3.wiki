@@ -12,3 +12,4 @@ This module will get you started with pyNTM
   * Visualization of the topology (beta)
 * How to extract needed/valuable information, programmatically, from the model
 
+[Access the course here](https://github.com/tim-fiola/TRAINING---network_traffic_modeler_py3-pyNTM-/blob/master/pyNTM_training_module_2.pdf)
