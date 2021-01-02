@@ -29,7 +29,7 @@ vis.create_weathermap()
 ## Known Issues With WeatherMap
 * The `create_weathermap()` call must be used within a script.  If called at the live python3 CLI, the user will most likely receive the error message below:
 ```
-/Users/timothyfiola/Documents/python_crap/test_3.0/venv/bin/python3: can't find '__main__' module in '/Users/tfi/Documents/python_stuff/test_3.0'
+/Users/tfi/Documents/python_stuff/test_3.0/venv/bin/python3: can't find '__main__' module in '/Users/tfi/Documents/python_stuff/test_3.0'
 ```
 * Calling `create_weathermap()` may prompt the model object to converge again (akin to running update_simulation() on the Model object)
 
