@@ -27,12 +27,33 @@ vis.create_weathermap()
 
 
 ## Known Issues With WeatherMap
-* The `create_weathermap()` call must be used within a script.  If called at the live python3 CLI, the user will most likely receive the error message below:
+* Superficial message upon import of pyNTM classes
 ```
-/Users/tfi/Documents/python_stuff/test_3.0/venv/bin/python3: can't find '__main__' module in '/Users/tfi/Documents/python_stuff/test_3.0'
+>>> from pyNTM import PerformanceModel
+Error during import: No module named 'dash'. dash, dash_cytoscape,
+    dash_core_components, and dash_html_components modules are
+    required for the visualization_utility to run.
+
+    This visualization utility is a beta feature and so all of its
+    dependencies are not installed with the rest of the package.
+
+    If you encountered this error using the python3 interpreter,
+    run the following commands in your OS CLI:
+        pip3 install dash
+        pip3 install dash-cytoscape
+
+    These modules may not be compatible with the pypy3 interpreter.
+
+    If you encountered this error using pypy3, try using the python3
+    interpreter instead.
+
+    These requirements are also specified in requirements_visualization.txt
+    in the github repo.
 ```
-* Calling `create_weathermap()` may prompt the model object to converge again (akin to running update_simulation() on the Model object)
+This is superficial if you are not using the WeatherMap class.  If you do wish to use the new class, please explicitly install
+the `dash` and `dash-cytoscape` packages.
 
+This all has to do with my CI/CD environment not accepting the install of the `dash` and `dash-cytoscape` packages.
 
-I am investigating the root causes of the the items above
+At this time I am attempting to get my CI/CD environment to accept the install of the `dash` and `dash-cytoscape` packages.  
 
