@@ -16,7 +16,7 @@ Below is a simple example for use as a script called by python3.  The 'model_tes
 
 ```
 from pyNTM import FlexModel
-from pyNTM import WeatherMap
+from pyNTM.weathermap import WeatherMap
 
 model = FlexModel.load_model_file('model_test_topology_multidigraph.csv')
 
